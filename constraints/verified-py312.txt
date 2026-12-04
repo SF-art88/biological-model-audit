@@ -1,0 +1,6 @@
+# Direct numerical dependencies used for the Python 3.12 release checks.
+numpy==2.3.5
+pandas==3.0.1
+scipy==1.18.1
+scikit-learn==1.9.1
+
