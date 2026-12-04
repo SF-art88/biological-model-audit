@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this software version and the accompanying manuscript when using the framework."
+title: "Biological Model Audit"
+type: software
+authors:
+  - name: "Anonymous"
+version: "0.1.0"
+license: Apache-2.0
+abstract: "Python implementation accompanying 'Biological auditing of medical imaging AI: a statistical framework for deep learning and radiomics models'."
+keywords:
+  - scientific software
+  - conditional permutation tests
+  - model evaluation
+  - statistical inference
+
