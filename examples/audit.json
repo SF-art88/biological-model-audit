@@ -1,0 +1,63 @@
+{
+  "inputs": {
+    "metadata": "metadata.csv",
+    "predictions": "predictions.csv",
+    "representations": "representations.csv",
+    "edits": "edits.csv"
+  },
+  "seed": 317,
+  "targets": [
+    {
+      "name": "measurement",
+      "type": "continuous",
+      "contrast": "point"
+    },
+    {
+      "name": "marker",
+      "type": "binary",
+      "levels": [
+        0,
+        1
+      ],
+      "contrast": "exact"
+    }
+  ],
+  "q1": {
+    "family_size": 1
+  },
+  "q2": {
+    "n_permutations": 199
+  },
+  "q3": {
+    "components": [
+      3
+    ],
+    "maps": [
+      {
+        "model": "model_a",
+        "layer": "features",
+        "mode": "pooled_scaled"
+      }
+    ]
+  },
+  "q4": {
+    "bank_sensitivities": [
+      {
+        "target": "marker",
+        "require_in_range": true
+      }
+    ],
+    "donor_readers": {
+      "bank_target": "marker",
+      "outcome": 1,
+      "baseline": [
+        "background"
+      ],
+      "added": [
+        "attribute"
+      ]
+    }
+  },
+  "recipient_reweighting": {}
+}
+
