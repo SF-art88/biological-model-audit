@@ -2,6 +2,10 @@
 
 A Python implementation of *Biological auditing of medical imaging AI: a statistical framework for deep learning and radiomics models*. The framework compares a frozen predictor with measurements collected on the same subjects. The recorded outcome and provenance define the groups within which comparisons are made. Users supply tables of predictions, measurements and, where needed, representations or feature-edit responses.
 
+[![Four panels show target coverage and variation (Q1), score association within outcome and provenance groups (Q2), prediction gain from stored features (Q3), and the effect of matched donor feature replacement on model predictions (Q4).](docs/figures/Figure_1.png)](docs/figures/Figure_1.png)
+
+**Figure 1. Biological auditing framework.**
+
 | Question | Quantity | Main output |
 | --- | --- | --- |
 | Q1. Who was measured, and how did the target vary? | Coverage, within-group variation and prespecified, provenance-standardised outcome contrasts | Counts, distributions, contrasts and eligible intervals |
@@ -129,7 +133,7 @@ Tests use synthetic inputs and independent reference calculations. The [verifica
 
 Cite the software version in [CITATION.cff](CITATION.cff) and the accompanying manuscript, *Biological auditing of medical imaging AI: a statistical framework for deep learning and radiomics models*. The citation is anonymized for review.
 
-This project is released under the Apache License 2.0. See [LICENSE](LICENSE).
+The software is released under the Apache License 2.0. See [LICENSE](LICENSE).
 
 This repository is intended for research and reproducibility purposes. It has not been validated, certified, or approved as a clinical medical device.
 
